@@ -20,7 +20,7 @@ questionar, testar e errar. É exatamente assim que aprendo. ⚡
       <br>
       <b>✦ &nbsp; ONDE ME ENCONTRAR &nbsp; ✦</b>
       <br><br>
-      <a href="https://linkedin.com/in/SEU_USUARIO">
+      <a href="https://www.linkedin.com/in/vitor-duan-6629b93b0?utm_source=share_via&utm_content=profile&utm_medium=member_android">
         <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
       </a>
       &nbsp;
