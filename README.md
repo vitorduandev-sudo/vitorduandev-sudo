@@ -10,4 +10,4 @@ Sou autodidata e aprendo melhor quando tenho um problema pra resolver. No projet
 
 Como resumir as leituras de um galpão ao longo do tempo? Nesse estudo, uso dados simulados para explorar temperatura, umidade e concentração de amônia. Deixei o código e o notebook disponíveis no repositório.
 
-[LinkedIn](https://www.linkedin.com/in/vitor-duan-6629b93b0/) · [E-mail](mailto:vitorduandev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vitorduan/) · [E-mail](mailto:vitorduandev@gmail.com)
